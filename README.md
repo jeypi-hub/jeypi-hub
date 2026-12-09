@@ -1,4 +1,7 @@
-<h1 align="center">Hi! I'm Jeypi 👋</h1>
+<h1 align="center">
+  Hi! I'm Jeypi 👋
+  <img src="./assets/jeypi-wave.gif" alt="Jeypi waving" width="75" align="absmiddle" />
+</h1>
 
 <h3 align="center">
 <em>I'm A Frontend Developer.</em>
@@ -34,14 +37,6 @@
 </table>
 
 <div align="center">
-
-  <h2>🤖 Meet My Portfolio AI Assistant</h2>
-  <p>
-    <a href="https://johnpaul-portfolio.pages.dev">
-      <img src="./assets/assistant.png" alt="Jeypi AI Assistant" width="180" />
-    </a>
-  </p>
-  <p><em>Say hi to my pixel-art AI assistant over on my <a href="https://johnpaul-portfolio.pages.dev">Portfolio</a>!</em></p>
 
   <h2>💻 Tech Stack</h2>
 
