@@ -1,5 +1,4 @@
-<h1 align="center">Hi! I'm Jeypi </h1>
-
+<h1 align="center">Hi! I'm Jeypi 👋</h1>
 
 <h3 align="center">
 <em>I'm A Frontend Developer.</em>
@@ -36,6 +35,14 @@
 
 <div align="center">
 
+  <h2>🤖 Meet My Portfolio AI Assistant</h2>
+  <p>
+    <a href="https://johnpaul-portfolio.pages.dev">
+      <img src="./assets/assistant.png" alt="Jeypi AI Assistant" width="180" />
+    </a>
+  </p>
+  <p><em>Say hi to my pixel-art AI assistant over on my <a href="https://johnpaul-portfolio.pages.dev">Portfolio</a>!</em></p>
+
   <h2>💻 Tech Stack</h2>
 
   <p>
@@ -63,7 +70,7 @@
     <img src="https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white" />
     <img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white" />
     <img src="https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white" />
-    <a href=https://johnpaul-portfolio.pages.dev"><img src="https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139"  />
+    <a href="https://johnpaul-portfolio.pages.dev"><img src="https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=%23FF7139" /></a>
     <img src="https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white" />
   </p>
 
@@ -75,7 +82,7 @@
   <br>
   <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=jeypi-hub&theme=discord_old_blurple&hide_border=true&include_all_commits=false&count_private=true&layout=compact" />
 
-<h2>🌐 Socials</h2>
+  <h2>🌐 Socials</h2>
 
   <p>
     <a href="https://www.facebook.com/SerniculaPaglinawanJanpol"><img src="https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white" /></a>
