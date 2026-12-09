@@ -1,6 +1,6 @@
 <h1 align="center">
   Hi! I'm Jeypi 👋
-  <img src="./assets/jeypi-wave.gif" alt="Jeypi waving" width="75" align="absmiddle" />
+  <img src="./assets/jeypi-wave.gif" alt="Jeypi waving" width="300" align="absmiddle" />
 </h1>
 
 <h3 align="center">
